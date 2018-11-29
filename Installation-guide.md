@@ -48,7 +48,7 @@ flask run
 ```
 
 **Test application** <br>
+Set APP_CONFIG_FILE to config/testing.py and than
 ```
-SET APP_CONFIG_FILE=config/testing.py
 pytest
 ```
