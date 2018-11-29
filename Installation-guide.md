@@ -1,6 +1,21 @@
-Analytics tracker requires [Pip](https://pypi.org/project/pip/) and [Virtual environment](https://virtualenv.pypa.io/en/latest/installation/)  be installed on your system.
+Analytics tracker requires Python3, [Pip](https://pypi.org/project/pip/) and [Virtual environment](https://virtualenv.pypa.io/en/latest/installation/) be installed on your system.
 
-### Setting up
+### Using Makefile
+Use make utility(Linux only) to:
+- initialize app (load dependencies, initialize db):
+```
+make dp
+```
+- run app (only if *dp* done)
+```
+make run
+```
+- run tests
+```
+make test
+```
+
+### Manual setup
 Navigate to 'analytics-tracker' project root and setup virtual environment:</br>
 
 <sub>On Windows</sub>
