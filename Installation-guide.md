@@ -24,7 +24,7 @@ py -3 -m venv venv
 ```
 <sub>On Mac, Linux</sub>
 ```
-virtualenv venv -p python3;
+virtualenv venv -p python3
 ```
 
 <br>Activate the environment: <br>
