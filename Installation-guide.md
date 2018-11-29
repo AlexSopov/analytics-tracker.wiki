@@ -19,7 +19,7 @@ venv\Scripts\activate
 ```
 <sub>On Mac, Linux</sub>
 ```
-venv\Scripts\activate
+. venv/bin/activate
 ```
 
 <br>Install packages: <br>
