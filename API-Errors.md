@@ -1,4 +1,9 @@
-### Error codes
+### Errors
+*404* - NOT FOUND on not valid URI <br>
+*400* - On not valid request body <br>
+*500* - Server fail (code error, DB connection, etc) <br>
+
+### Error sub-codes
 API can specify sub-codes of bad requests. Table of content:
 
 | Code | Description |
