@@ -1,7 +1,8 @@
 ## Overview
 In tracking events we have 2 main domain objects: project - for which event is executed, and event - directly event that is raised for project. <br>
 As there can be different types of event, each event type is stored in different table and has reference to project for which it was raised.<br> 
-You can see database declaration [here](https://github.com/AlexSopov/analytics-tracker/tree/master/app/tracker/models).
+You can see database declaration [here](https://github.com/AlexSopov/analytics-tracker/tree/master/app/tracker/models) <br>
+As test and development database engine SQLite is used. On production server, PostgreSQL will be used.
 
 
 ## Schema
